@@ -2,7 +2,7 @@
 
 **“LLM의 답을 그대로 믿지 않고, 근거를 보여 주고 [코드로 검증하는](https://github.com/HJU5022/Marvia/blob/v2/src/marvia/graph/verify.py) 에이전트를 만듭니다.”**
 
-해군 전자부사관으로 6년간 함정 항해·통신·전자장비(레이더·GPS·AIS) 정비와 장비 도입 사업을 담당했고, 현재는 현장의 데이터를 도구·RAG·평가 체계로 연결하는 AI 에이전트 서비스를 개발합니다.
+해군 전자부사관으로 6년간 함정 항해장비 및 통신·전자장비 정비와 장비 도입 사업을 담당했고, 현재는 현장의 데이터를 도구·RAG·평가 체계로 연결하는 AI 에이전트 서비스를 개발합니다.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hajeongun--portfolio.vercel.app-111111?style=flat-square)](https://hajeongun-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-hajeongun.dev@gmail.com-313131?style=flat-square&logo=gmail&logoColor=white)](mailto:hajeongun.dev@gmail.com)
