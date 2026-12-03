@@ -1,27 +1,40 @@
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HJU5022&layout=compact&hide_border=true&hide_title=true&langs_count=6&card_width=300&bg_color=00000000&text_color=e6edf3">
-<img align="right" width="300" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HJU5022&layout=compact&hide_border=true&hide_title=true&langs_count=6&card_width=300&bg_color=00000000&text_color=1f2328">
-</picture>
+### 안녕하세요, AI 에이전트 개발자 하정운입니다.
 
-### Hey, I'm Jeongun 👋
+**“LLM의 답을 그대로 믿지 않고, 근거를 보여 주고 [코드로 검증하는](https://github.com/HJU5022/Marvia/blob/v2/src/marvia/graph/verify.py) 에이전트를 만듭니다.”**
 
-🤖 **하정운** · AI Agent Developer
+해군 전자부사관으로 6년간 함정 항해·통신·전자장비(레이더·GPS·AIS) 정비와 장비 도입 사업을 담당했고, 현재는 현장의 데이터를 도구·RAG·평가 체계로 연결하는 AI 에이전트 서비스를 개발합니다.
 
-🧪 I build agents with LangGraph, MCP and RAG — and the evals that check them.
+[![Portfolio](https://img.shields.io/badge/Portfolio-hajeongun--portfolio.vercel.app-111111?style=flat-square)](https://hajeongun-portfolio.vercel.app)
+[![Email](https://img.shields.io/badge/Email-hajeongun.dev@gmail.com-313131?style=flat-square&logo=gmail&logoColor=white)](mailto:hajeongun.dev@gmail.com)
 
-[![portfolio](https://img.shields.io/badge/portfolio-hajeongun--portfolio.vercel.app-313131?style=flat&labelColor=545454)](https://hajeongun-portfolio.vercel.app) [![email](https://img.shields.io/badge/email-hajeongun.dev@gmail.com-313131?style=flat&labelColor=545454)](mailto:hajeongun.dev@gmail.com) ![views](https://komarev.com/ghpvc/?username=HJU5022&style=flat&color=313131&label=views&abbreviated=true)
+---
 
-<br clear="right">
+### 대표 프로젝트
 
-> *I trust test results and code, not LLM output — so my agents show their evidence, and [code checks it](https://github.com/HJU5022/Marvia/blob/main/backend/app/services/chat/citations.py).*
+| 프로젝트 | 해결한 문제 | 담당 역할 | 핵심 검증 결과 |
+| :--- | :--- | :--- | :--- |
+| [**SojaFit**](https://github.com/HJU5022/SojaFit) | 회로(KiCad)에서 다이오드 역할을 읽고 데이터시트 쪽·표·행 근거로 대체 부품 판정 | 3인 팀장 · 기획·RAG·LangGraph·평가 | 검색 Page Recall@5 **0.579 → 0.908**, 동결 평가셋 50문항 **50/50 · 49/50** (2회) |
+| [**Marvia v2**](https://github.com/HJU5022/Marvia) | 부산항 수입 화물 상태·신고 기한을 현행 법령 근거와 함께 안내·검증 | 2인 팀장 · v2 에이전트·검증·평가 주도 | 30문항 행동 정확도 **0.90** (3회 평균), 테스트 **1,413개**·정적 타입 검사 CI |
+| [**K-Menu Voice Guide**](https://github.com/HJU5022/K_Menu_Voice_Guide) | 영어권 관광객용 메뉴판 촬영 → 음식 설명·맵기별 영어 음성 가이드 | 4인 팀장 · OCR 튜닝·TTS 공동·앱·통합 | OCR 매칭 재현율 **0% → 91.67%** (숫자 붕괴 복구), 음성 응답 **33초 → 1.8ms** |
 
-#### ⚡ How I work
+> 각 프로젝트의 화면 캡처, 협업 조율 사례, AI 활용·검증 기록은 [포트폴리오 웹사이트](https://hajeongun-portfolio.vercel.app)에서 한 번에 볼 수 있습니다.
 
-- I once lost a model's weights and its baseline scores. Since then, the numbers I report come with their raw result files.
-- I measure before I trust: a 30-case golden set, re-run 6×, with the spread reported.
+---
 
-#### 🛠️ Stack
+### 일하는 방식
 
-![Python](https://img.shields.io/badge/Python-313131?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-313131?style=flat&logo=fastapi&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-313131?style=flat&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-313131?style=flat&logo=modelcontextprotocol&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-313131?style=flat) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-313131?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-313131?style=flat&logo=docker&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-313131?style=flat&logo=pytorch&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-313131?style=flat&logo=flutter&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-313131?style=flat&logo=nextdotjs&logoColor=white)
+- **판단은 코드로 고정**: 숫자·단위 비교, 기한 계산, 인용 출처 검증, 민감 정보 가림은 LLM에 맡기지 않고 코드로 강제합니다.
+- **원시 결과와 사전 등록 기준**: 예전에 모델 가중치와 기준 점수를 잃어버린 뒤로, 보고하는 모든 숫자는 원시 결과 파일과 반복 측정 편차를 함께 남깁니다.
+- **효과 없는 기술은 채택하지 않음**: `Marvia`에서 GraphRAG·맥락 보강 검색을 직접 비교 측정한 뒤 이득이 불분명해 기본값에서 제외했습니다.
 
-Tip: Run `npx github:HJU5022/HJU5022` to meet me in your terminal.
+---
+
+### 기술 스택
+
+- **Agent · RAG**: Python, LangGraph, FastMCP, pgvector, BM25 Hybrid Search, Docling, Langfuse
+- **Backend · Infra**: FastAPI, Starlette, PostgreSQL, Supabase, Docker, Cloud Run, GitHub Actions
+- **Model · Client**: PyTorch, PaddleOCR, Qwen3-TTS(LoRA), Next.js, React, TypeScript, Flutter
+
+---
+
+<sub>터미널에서 간단히 보기: `npx github:HJU5022/HJU5022`</sub>
